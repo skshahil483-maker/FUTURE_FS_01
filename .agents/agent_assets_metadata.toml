@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5IoXVUPjesSUPsFQhgXBJ"
+uri = "file://artifacts/portfolio/public/profile.png"
+type = "image"
+title = "developer portrait headshot"
+
+[[generated]]
+id = "j0xsGluByVaIR6wW9PbQi"
+uri = "file://artifacts/portfolio/public/project-crm.png"
+type = "image"
+title = "crm project icon"
+
+[[generated]]
+id = "SksJ4gVP0G6naLoOfsi-m"
+uri = "file://artifacts/portfolio/public/project-brewbuzz.png"
+type = "image"
+title = "brewbuzz cafe logo"
+
+[[generated]]
+id = "dB_JPytAJC2CK4wFOnaRj"
+uri = "file://artifacts/portfolio/public/project-audiora.png"
+type = "image"
+title = "audiora ai audio logo"

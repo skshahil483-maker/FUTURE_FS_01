@@ -1,0 +1,245 @@
+# Shahil
+
+## Full Stack Developer | AI Enthusiast | Problem Solver
+
+Building scalable web applications, AI-powered solutions, and user-focused digital experiences.
+
+I am passionate about transforming ideas into innovative digital products that solve real-world problems. With expertise in full-stack development and a strong interest in artificial intelligence, I create modern, responsive, and high-performance applications that deliver meaningful user experiences.
+
+**Tech Stack:** React.js • Node.js • Express.js • MongoDB • MySQL • JavaScript • Python • Java • Tailwind CSS
+
+**Call To Action**
+
+* View My Work
+* Download Resume
+* Contact Me
+
+---
+
+# About Me
+
+Hello! I'm Shahil, a passionate Full Stack Developer dedicated to building innovative and impactful digital solutions.
+
+I specialize in developing modern web applications, business websites, and AI-powered systems. I enjoy solving complex problems, learning new technologies, and creating products that provide real value to users. My goal is to combine technical expertise with creativity to deliver scalable and user-friendly applications.
+
+I have practical experience working on real-world projects and completed a Full Stack Developer Internship, where I gained valuable industry exposure to software development workflows, API integration, database management, and collaborative development practices.
+
+### What I Do
+
+✔ Full Stack Web Development
+
+✔ Responsive UI/UX Design
+
+✔ REST API Development
+
+✔ Database Design & Management
+
+✔ AI & Machine Learning Projects
+
+---
+
+# Experience
+
+## Full Stack Developer Intern
+
+### InternsFuture
+
+Successfully completed a Full Stack Development Internship where I worked on building modern web applications and strengthening my skills in frontend and backend technologies.
+
+### Responsibilities
+
+* Developed responsive and user-friendly web interfaces.
+* Built and integrated RESTful APIs.
+* Worked with databases for efficient data management.
+* Collaborated on software development projects.
+* Followed industry-standard coding practices using Git and GitHub.
+* Participated in debugging, testing, and deployment activities.
+
+### Skills Gained
+
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* MySQL
+* API Integration
+* Git & GitHub
+* Full Stack Development
+
+---
+
+# Featured Projects
+
+## Mini CRM System
+
+### Full Stack Web Application
+
+A Customer Relationship Management platform designed to help businesses efficiently manage customers, leads, and business interactions.
+
+### Key Features
+
+* Customer Management
+* Lead Tracking
+* Dashboard Analytics
+* Secure Authentication
+* CRUD Operations
+* Responsive Design
+
+### Technologies Used
+
+React.js • Node.js • Express.js • MongoDB
+
+### Impact
+
+Streamlined customer management processes and improved data organization for business workflows.
+
+---
+
+## BrewBuzz Cafe Website
+
+### Live Business Website
+
+A modern business website developed for BrewBuzz Cafe to establish a strong online presence and improve customer engagement.
+
+### Key Features
+
+* Responsive Design
+* Interactive Menu Section
+* Contact Form Integration
+* Business Information Display
+* Modern User Experience
+* Mobile-Friendly Interface
+
+### Technologies Used
+
+React.js • Tailwind CSS • Supabase
+
+### Status
+
+Live Business Project
+
+### Impact
+
+Enhanced online visibility and provided customers with an engaging digital experience.
+
+---
+
+## Audiora – The Next-Generation Social Audio Ecosystem
+
+### AI-Powered Innovation Project
+
+Audiora is a futuristic social audio platform that enables users to transform content into personalized audio experiences while connecting creators and listeners through AI-powered insights.
+
+### Key Features
+
+* AI Audio Generation
+* Personalized Content Recommendations
+* Creator Ecosystem
+* Audio Content Discovery
+* Social Engagement Features
+* Smart User Insights
+
+### Technologies Used
+
+React.js • Node.js • Python • MongoDB • AI APIs
+
+### Vision
+
+To redefine content consumption by making information more accessible through intelligent audio experiences.
+
+---
+
+# Technical Skills
+
+## Frontend Development
+
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Tailwind CSS
+* Bootstrap
+
+## Backend Development
+
+* Node.js
+* Express.js
+* Python
+* Java
+
+## Databases
+
+* MongoDB
+* MySQL
+
+## Tools & Platforms
+
+* Git
+* GitHub
+* VS Code
+* Figma
+
+## Soft Skills
+
+* Problem Solving
+* Team Collaboration
+* Communication
+* Adaptability
+* Time Management
+
+---
+
+# Achievements
+
+🏆 Full Stack Developer Intern at InternsFuture
+
+🏆 Developed Multiple Full Stack Applications
+
+🏆 Built a Live Business Website
+
+🏆 Designed AI-Based Projects
+
+🏆 Continuous Learner & Technology Enthusiast
+
+---
+
+# My Vision
+
+I believe technology should solve meaningful problems and create positive impact. My goal is to continue building innovative applications that combine modern web development and artificial intelligence to deliver exceptional user experiences.
+
+---
+
+# Contact Me
+
+## Let's Build Something Amazing Together
+
+I'm always open to discussing new opportunities, collaborations, and exciting projects.
+
+### Get In Touch
+
+📧 Email: [your-](mailto:your-email@example.com)[skshahil483@gmail.com](mailto:skshahil483@gmail.com)
+
+💼 LinkedIn: your-https://www.linkedin.com/in/shahisk
+
+💻 GitHub: your-https://github.com/skshahil483-maker
+
+📍 India
+
+### Contact Form
+
+* Name
+* Email
+* Subject
+* Message
+
+**Send Message**
+
+---
+
+# Footer
+
+Shahil © 2026
+
+Crafting Digital Experiences with Code & Creativity.
+
+Full Stack Developer | AI Enthusiast | Lifelong Learner
