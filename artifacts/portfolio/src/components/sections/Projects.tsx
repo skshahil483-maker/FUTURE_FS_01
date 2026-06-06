@@ -15,7 +15,7 @@ export function Projects() {
       tech: ["React.js", "Node.js", "Python", "MongoDB", "AI APIs"],
       image: "/project-audiora.png",
       featured: true,
-      github: "https://github.com/skshahil483-maker",
+      github: "https://github.com/vkrfish/audiora-ai",
       live: "#"
     },
     {
@@ -27,7 +27,7 @@ export function Projects() {
       tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
       image: "/project-crm.png",
       featured: false,
-      github: "https://github.com/skshahil483-maker",
+      github: "https://github.com/skshahil483-maker/FUTURE_FS_02",
       live: "#"
     },
     {
