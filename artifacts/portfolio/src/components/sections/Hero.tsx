@@ -72,7 +72,7 @@ export function Hero() {
               <img 
                 src="/profile.png" 
                 alt="Shahil - Full Stack Developer" 
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-[center_15%]"
                 data-testid="hero-image"
               />
             </div>

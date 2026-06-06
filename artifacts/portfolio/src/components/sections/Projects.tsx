@@ -16,7 +16,7 @@ export function Projects() {
       image: "/project-audiora.png",
       featured: true,
       github: "https://github.com/vkrfish/audiora-ai",
-      live: "#"
+      live: "https://audiora-ai.vercel.app/"
     },
     {
       id: "crm",
@@ -28,7 +28,7 @@ export function Projects() {
       image: "/project-crm.png",
       featured: false,
       github: "https://github.com/skshahil483-maker/FUTURE_FS_02",
-      live: "#"
+      live: "https://future-fs-02-delta-dusky.vercel.app"
     },
     {
       id: "brewbuzz",
@@ -40,8 +40,8 @@ export function Projects() {
       image: "/project-brewbuzz.png",
       featured: false,
       status: "Live Business Project",
-      github: "https://github.com/skshahil483-maker",
-      live: "#"
+      github: "https://github.com/skshahil483-maker/FUTURE_FS_03",
+      live: "https://preview--elegant-pages-plus.lovable.app/"
     }
   ];
 
