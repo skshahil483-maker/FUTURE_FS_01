@@ -8,7 +8,6 @@ import { Projects } from "@/components/sections/Projects";
 import { Skills } from "@/components/sections/Skills";
 import { Achievements } from "@/components/sections/Achievements";
 import { Contact } from "@/components/sections/Contact";
-import { Certificates } from "@/components/sections/Certificates";
 
 export default function Home() {
   const schemaOrgJSONLD = {
@@ -61,7 +60,6 @@ export default function Home() {
           <Projects />
           <Skills />
           <Achievements />
-          <Certificates />
           <Contact />
         </main>
 
